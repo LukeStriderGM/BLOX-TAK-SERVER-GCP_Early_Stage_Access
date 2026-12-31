@@ -1,3 +1,25 @@
+---
+<div align="center">
+
+### BLOX-TAK-SERVER-GCP-PQC
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="2027-01-01.png" alt="BLOX-TAK-SERVER-GCP-PQC"/>
+
+<br><br>
+
+**WORK IN PROGRESS - PQC IN NEW REPO:**<br>
+<a href="https://github.com/OFFICINA-FERRARIA/BLOX-TAK-SERVER-GCP-PQC">https://github.com/OFFICINA-FERRARIA/BLOX-TAK-SERVER-GCP-PQC</a>
+
+</div>
+
+---
+
 # 🇺🇸 BLOX-TAK-SERVER-GCP (Early Stage Access)
 
 Welcome to the early stage repository for the **BLOX-TAK-SERVER-GCP** project. This suite of scripts is designed to provide a robust, secure, and highly automated foundation for deploying a TAK (Team Awareness Kit) ecosystem on the Google Cloud Platform.
