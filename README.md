@@ -14,7 +14,8 @@
 <br><br>
 
 **WORK IN PROGRESS - PQC IN NEW REPO:**<br>
-<a href="https://github.com/OFFICINA-FERRARIA/BLOX-TAK-SERVER-GCP-PQC">https://github.com/OFFICINA-FERRARIA/BLOX-TAK-SERVER-GCP-PQC</a>
+
+https://github.com/OFFICINA-FERRARIA/BLOX-TAK-SERVER-GCP-PQC/blob/master/SECURITY.md
 
 </div>
 
